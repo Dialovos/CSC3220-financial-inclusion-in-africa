@@ -9,7 +9,7 @@ data_split <- sample(nrow(dataset), size = round(0.8 * nrow(dataset)))
 train_data <- dataset[data_split, ]
 test_data <- dataset[-data_split, ]
 
-datasetKNN <- nearest_neighbor(mode='classification', neighbors=3)     
+datasetKNN <- nearest_neighbor(mode='classification', neighbors=5)     
 
 datasetRecipe <- recipe(bank_account ~ location_type+cellphone_access+household_size+age_of_respondent+gender_of_respondent+relationship_with_head+marital_status+education_level+job_type,
                           data = train_data) |>
