@@ -1,5 +1,6 @@
-suppressPackageStartupMessages(library(tidyverse))
-suppressPackageStartupMessages(library(tidymodels))
+library(tidyverse)
+library(tidymodels)
+library(kknn)
 
 dataset <- read.csv("financial-inclusion-in-africa/Train.csv")
 
