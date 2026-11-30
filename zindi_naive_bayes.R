@@ -7,7 +7,7 @@ library(caTools)  # sample.split()
 library(caret)    # confusionMatrix()
 
 
-df <- read.csv("C:/Users/haliv/Fundementals/Train.csv", stringsAsFactors = TRUE)  
+df <- read.csv("Train.csv", stringsAsFactors = TRUE)  
 head(df)
 str(df)
 
