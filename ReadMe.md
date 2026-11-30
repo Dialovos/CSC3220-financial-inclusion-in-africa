@@ -16,19 +16,37 @@ It can be found here: https://zindi.world/competitions/financial-inclusion-in-af
 The raw data we used is also in the "Train.csv" file
 
 ## Technologies used
-You will need R and RStudio version 2026.11.0 or newer. 
-You will also need the following RPackages installed: ggpot2, dplyr for base analysis
-. For decision trees, you will need Rpart and Rplot
-. For linear regression you will need e1071 and CaTools 
+- R
+- RStudio
 
+## Packages
+- ggplot2
+- dplyr
+- Rpart
+- Rpart.plot
+- e1071
+- CaTools
+- kknn
+- caret
 
 ## Installation and Setup
-Install R
-Install RStudio 
-Clone this repository
-Open this repository in your RStudio 
-Install the required R packages for the model you will want to run
+1. Download R
+   [Download R](https://cran.r-project.org/)
+3. Install RStudio
+   [RStudio Installation guide](https://rstudio-education.github.io/hopr/starting.html)
+5. Clone this repository
+6. Open this repository in RStudio 
+7. Install the required R packages for the model you will want to run
+   
+```r
+install.packages(c("dplyr", "ggplot2", "Rpart", "Rpart.plot", "e1071", "CaTools", "kknn", "caret" ))
+
+```
 
 ##  Contributors
 
-  Ellie Williams, Zoey Gidley, Nolan Hiliva, Hoang Le, Nevaeh Zumbrun
+  Ellie Williams
+  Zoey Gidley
+  Nolan Hiliva
+  Hoang Le
+  Nevaeh Zumbrun
