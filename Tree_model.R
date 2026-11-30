@@ -9,7 +9,16 @@ library(tidyr)
                        # Set a seed for reproductability
 set.seed(1)
 
-split <- createDataPartition(       #splitting the data 
+model_data <- raw_data |>                                 #cleaning the data for the tree
+  select(-any_of(c("has_account", "year", "uniqueid"))) |>
+  mutate(
+    across(where(is.character), as.factor),
+    bank_account = factor(bank_account, levels = c("No", "Yes"))
+  ) |>
+  drop_na()
+
+  
+split <- createDataPartition(       #splitting the data 80/20
   model_data$bank_account,
   p = 0.80,
   list = FALSE
