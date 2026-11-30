@@ -8,7 +8,7 @@ library(tidyr)
 
                        # Set a seed for reproductability
 set.seed(1)
-
+raw_data <-read.csv("Train.csv")   #read in the data
 model_data <- raw_data |>                                 #cleaning the data for the tree
   select(-any_of(c("has_account", "year", "uniqueid"))) |>
   mutate(
