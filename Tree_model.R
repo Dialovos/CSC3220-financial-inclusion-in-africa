@@ -9,6 +9,14 @@ library(tidyr)
                        # Set a seed for reproductability
 set.seed(1)
 
+split <- createDataPartition(       #splitting the data 
+  model_data$bank_account,
+  p = 0.80,
+  list = FALSE
+)
+
+train_data <- model_data[split, ]
+test_data <- model_data[-split, ]
 
                   # Building the decision tree
 tree_model <- rpart(
