@@ -17,7 +17,7 @@ df$year     <- as.factor(df$year)
 df$bank_account <- factor(df$bank_account, levels = c("No", "Yes"))
 
 #Split the dataset 70:30
-set.seed(123)
+set.seed(1)
 split <- sample.split(df$bank_account, SplitRatio = 0.8)
 train_cl <- subset(df, split == TRUE)
 test_cl  <- subset(df, split == FALSE)
